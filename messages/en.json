@@ -214,7 +214,8 @@
     "availableHint": "When off, you won't appear in donor search.",
     "save": "Save",
     "saving": "Saving…",
-    "saved": "Profile saved."
+    "saved": "Profile saved.",
+    "ageWarning": "People aged 18 to 60 can usually donate. For you, the blood bank or a doctor makes the final decision. You can still save your profile."
   },
   "avatar": {
     "choose": "Choose photo",
@@ -279,7 +280,8 @@
       "donated": "Donated ✓",
       "declined": "Declined",
       "no_show": "No-show",
-      "withdrawn": "Withdrawn"
+      "withdrawn": "Withdrawn",
+      "closed": "Request closed"
     }
   },
   "urgency": {

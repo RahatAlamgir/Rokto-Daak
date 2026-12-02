@@ -65,6 +65,8 @@ export async function createRequest(values: RequestInput, targetDonorId?: string
     })
     .select("id")
     .single();
+  // The database enforces the same limit (two tabs could race past the check above).
+  if (error?.message === "too_many_open_requests") return { ok: false, error: "tooManyOpen" };
   if (error || !created) return { ok: false, error: "generic" };
 
   const { error: contactError } = await supabase

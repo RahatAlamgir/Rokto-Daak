@@ -34,9 +34,11 @@ export default async function DashboardPage() {
 
   const openRequests = requests.filter((r) => r.status === "open");
   const pastRequests = requests.filter((r) => r.status !== "open");
-  const accepted = donations.filter((d) => d.status === "accepted");
+  // An offer on a request that already closed (someone else helped, or it was cancelled) is no longer "to do".
+  const isLive = (d: (typeof donations)[number]) => d.status === "accepted" && d.request?.status === "open";
+  const accepted = donations.filter(isLive);
   const completed = donations.filter((d) => d.status === "donated");
-  const other = donations.filter((d) => d.status !== "accepted" && d.status !== "donated");
+  const other = donations.filter((d) => d.status !== "donated" && !isLive(d));
 
   const last = p.last_donated_at ? new Date(p.last_donated_at) : null;
   const eligibleFrom = !isEligible(last) ? nextEligibleDate(last)?.toISOString() ?? null : null;

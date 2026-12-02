@@ -545,3 +545,28 @@ create policy "avatars_update_own" on storage.objects
 create policy "avatars_delete_own" on storage.objects
   for delete to authenticated
   using (bucket_id = 'avatars' and (storage.foldername(name))[1] = (select auth.uid())::text);
+
+
+-- ===== 0005: max 3 open requests per person (enforced in the database) =====
+
+create or replace function public.enforce_open_request_limit()
+returns trigger language plpgsql security definer set search_path = '' as $$
+declare v_open integer;
+begin
+  select count(*) into v_open
+  from public.blood_requests
+  where requester_id = new.requester_id and status = 'open';
+
+  if v_open >= 3 then
+    raise exception 'too_many_open_requests';
+  end if;
+  return new;
+end $$;
+
+drop trigger if exists trg_open_request_limit on public.blood_requests;
+create trigger trg_open_request_limit
+  before insert on public.blood_requests
+  for each row execute function public.enforce_open_request_limit();
+
+-- Only the trigger itself runs it.
+revoke execute on function public.enforce_open_request_limit() from public, anon, authenticated;

@@ -5,7 +5,9 @@ import { useWatch, type UseFormReturn } from "react-hook-form";
 import { FormField } from "@/components/shared/form-field";
 import { PhoneInput } from "@/components/shared/phone-input";
 import { ToggleSwitch } from "@/components/shared/toggle-switch";
+import { FormAlert } from "@/components/shared/form-alert";
 import { Input } from "@/components/ui/input";
+import { ageFromBirthDate } from "@/lib/blood";
 import { cn } from "@/lib/utils";
 import type { ProfileValues } from "../schemas";
 
@@ -26,7 +28,12 @@ export function DonorFields({ form }: { form: UseFormReturn<ProfileValues> }) {
   const gender = useWatch({ control, name: "gender" });
   const lastDonatedAt = useWatch({ control, name: "lastDonatedAt" });
   const isAvailable = useWatch({ control, name: "isAvailable" });
+  const dateOfBirth = useWatch({ control, name: "dateOfBirth" });
   const neverDonated = lastDonatedAt === "";
+  // A guideline only: it never blocks saving. The blood bank makes the final call.
+  const birth = dateOfBirth ? new Date(dateOfBirth) : null;
+  const age = birth && !Number.isNaN(birth.getTime()) && birth.getFullYear() > 1900 ? ageFromBirthDate(birth) : null;
+  const outsideAge = age !== null && (age < 18 || age > 60);
 
   return (
     <div className="flex flex-col gap-5">
@@ -83,6 +90,7 @@ export function DonorFields({ form }: { form: UseFormReturn<ProfileValues> }) {
           {...register("dateOfBirth")}
         />
       </FormField>
+      {outsideAge ? <FormAlert tone="warning">{t("ageWarning")}</FormAlert> : null}
 
       <div className="flex flex-col gap-2">
         <FormField

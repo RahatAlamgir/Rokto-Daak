@@ -642,3 +642,11 @@ RPCs raise short error codes. Map them to translated messages in `messages/*.jso
 - **My dashboard:** my requests (+ responses) and my responses (+ request).
 - **Profile reviews:** `ratings` where `ratee_id = X` order by `created_at desc` limit 10,
   join rater name/avatar.
+
+---
+
+## 0005_open_request_limit.sql: open request limit (added after QA)
+
+The "max 3 open requests per person" rule is also enforced by a `before insert` trigger on
+`blood_requests` (`enforce_open_request_limit`, error code `too_many_open_requests`), so it holds
+even when someone calls the API directly. File: `supabase/migrations/0005_open_request_limit.sql`.

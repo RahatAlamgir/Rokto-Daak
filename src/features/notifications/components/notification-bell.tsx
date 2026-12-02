@@ -81,6 +81,8 @@ export function NotificationBell({ userId, unread }: NotificationBellProps) {
           (payload) => void onInsert((payload.new as { id: string }).id),
         )
         .subscribe((status, error) => {
+          // After unmount (or React's dev double-mount) closing the socket reports an "error". Not a real one.
+          if (cancelled) return;
           if (status === "CHANNEL_ERROR" || status === "TIMED_OUT") {
             console.error("[notifications] realtime", status, error ?? "");
           }

@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import type { MyDonation } from "@/features/responses/queries";
 
 const TONE: Record<string, string> = {
+  closed: "bg-surface-muted text-muted-foreground",
   accepted: "bg-info-soft text-info-soft-foreground",
   donated: "bg-success-soft text-success-soft-foreground",
   declined: "bg-surface-muted text-muted-foreground",
@@ -20,6 +21,8 @@ export function DonationRow({ donation }: { donation: MyDonation }) {
   const locale = useLocale() as "bn" | "en";
   const request = donation.request;
   if (!request) return null;
+  // Accepted, but the request closed in the meantime.
+  const statusKey = donation.status === "accepted" && request.status !== "open" ? "closed" : donation.status;
 
   return (
     <Link
@@ -33,8 +36,8 @@ export function DonationRow({ donation }: { donation: MyDonation }) {
           {districtName(request.district, locale)} · {format.dateTime(new Date(request.needed_by), { day: "numeric", month: "short" })}
         </span>
       </span>
-      <span className={cn("shrink-0 rounded-full px-2.5 py-0.5 text-[13px] font-semibold", TONE[donation.status])}>
-        {t(`donationStatus.${donation.status}`)}
+      <span className={cn("shrink-0 rounded-full px-2.5 py-0.5 text-[13px] font-semibold", TONE[statusKey])}>
+        {t(`donationStatus.${statusKey}`)}
       </span>
     </Link>
   );
