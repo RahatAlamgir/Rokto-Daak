@@ -1,0 +1,31 @@
+name: Keep alive
+
+# Once a day this calls the database function that expires old blood requests.
+# That also counts as activity, so the free Supabase project is never paused for inactivity.
+on:
+  schedule:
+    - cron: "17 3 * * *" # every day at 03:17 UTC (09:17 in Bangladesh)
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call expire_old_requests
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "Add the SUPABASE_URL and SUPABASE_ANON_KEY repository secrets first."
+            exit 1
+          fi
+          # --fail-with-body: a non-2xx answer fails the job, so a broken ping turns the run red.
+          curl --silent --show-error --fail-with-body \
+            --request POST "$SUPABASE_URL/rest/v1/rpc/expire_old_requests" \
+            --header "apikey: $SUPABASE_ANON_KEY" \
+            --header "Authorization: Bearer $SUPABASE_ANON_KEY" \
+            --header "Content-Type: application/json" \
+            --data '{}'
+          echo
+          echo "Done."

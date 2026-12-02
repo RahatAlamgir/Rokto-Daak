@@ -1,0 +1,659 @@
+{
+  "brand": {
+    "name": "Rokto Daak",
+    "latin": "রক্ত ডাক",
+    "tagline": "Answer the call, save a life"
+  },
+  "nav": {
+    "home": "Home",
+    "requests": "Requests",
+    "donors": "Donors",
+    "profile": "Profile",
+    "request": "Request",
+    "howItWorks": "How it works",
+    "login": "Log in",
+    "main": "Main menu",
+    "footer": "Footer menu"
+  },
+  "home": {
+    "openCalls": "{count, plural, one {# open request right now} other {# open requests right now}}",
+    "heading": "One call, one life.",
+    "subtitle": "Need blood? Post a call and nearby donors will know. Your number stays private, only the donor who accepts can see it.",
+    "ctaRequest": "Need blood: post a call",
+    "ctaDonate": "I want to donate",
+    "safetyTitle": "Never pay money for blood",
+    "safetyText": "Blood donation is voluntary and free. Report anyone who asks for money.",
+    "urgentTitle": "Urgent requests",
+    "seeAll": "See all requests",
+    "noUrgent": "No open requests right now. Good news!"
+  },
+  "footer": {
+    "about": "About us",
+    "eligibility": "Who can donate",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "free": "Completely free, for people."
+  },
+  "settings": {
+    "language": "Language",
+    "switchToEnglish": "Switch to English",
+    "switchToBangla": "বাংলায় দেখুন",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "toggleTheme": "Toggle theme",
+    "title": "Settings",
+    "system": "System",
+    "changePassword": "Change password",
+    "passwordChanged": "Your password was changed.",
+    "deleteTitle": "Delete account",
+    "deleteText": "Your name, photo, phone number and details are erased and your open requests are cancelled. This can't be undone.",
+    "deleteButton": "Delete my account",
+    "deleteConfirmTitle": "Delete for good?",
+    "deleteConfirmText": "Type {word} below to confirm.",
+    "deleteTypeLabel": "Type {word} to confirm",
+    "deleteConfirmButton": "Delete forever",
+    "deleting": "Deleting…",
+    "cancel": "Cancel"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "passwordHint": "At least 8 characters",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "google": "Continue with Google",
+    "or": "or",
+    "loginTitle": "Log in",
+    "loginSubtitle": "Sign in to your account",
+    "loginSubmit": "Log in",
+    "loggingIn": "Logging in…",
+    "forgot": "Forgot your password?",
+    "noAccount": "No account yet?",
+    "signupLink": "Sign up",
+    "signupTitle": "Create an account",
+    "signupSubtitle": "Takes about a minute. Completely free.",
+    "fullName": "Full name",
+    "terms": "I agree to the <link>Terms</link>",
+    "signupSubmit": "Sign up",
+    "signingUp": "Creating account…",
+    "haveAccount": "Already have an account?",
+    "loginLink": "Log in",
+    "checkInboxTitle": "Check your inbox",
+    "checkInboxText": "We sent a confirmation link to {email}. Click it to continue.",
+    "resend": "Send again",
+    "resent": "Link sent again.",
+    "forgotTitle": "Reset password",
+    "forgotSubtitle": "Enter your email and we'll send you a reset link.",
+    "sendLink": "Send link",
+    "sending": "Sending…",
+    "resetSentText": "If an account exists for this email, we've sent a reset link.",
+    "backToLogin": "Back to log in",
+    "resetTitle": "Set a new password",
+    "resetSubtitle": "Choose a new password.",
+    "resetSubmit": "Change password",
+    "saving": "Saving…",
+    "requestNewLink": "Get a new link"
+  },
+  "menu": {
+    "account": "My account",
+    "dashboard": "Dashboard",
+    "editProfile": "Edit profile",
+    "logout": "Log out",
+    "settings": "Settings"
+  },
+  "errors": {
+    "required": "This field is required",
+    "nameShort": "Name must be at least 2 characters",
+    "nameLong": "Name can be at most 80 characters",
+    "emailInvalid": "Enter a valid email",
+    "passwordShort": "Password must be at least 8 characters",
+    "passwordLong": "Password can be at most 72 characters",
+    "passwordMismatch": "Passwords don't match",
+    "termsRequired": "You must accept the Terms to continue",
+    "invalidInput": "Some details are wrong. Please check the form.",
+    "invalidCredentials": "Wrong email or password.",
+    "emailNotConfirmed": "Please confirm your email first. Check your inbox.",
+    "alreadyRegistered": "An account with this email already exists. Please log in.",
+    "rateLimited": "Too many attempts. Please try again in a little while.",
+    "linkExpired": "This link is old or invalid. Request a new one.",
+    "generic": "Something went wrong. Please try again.",
+    "districtRequired": "Select a district",
+    "phoneInvalid": "Enter a valid mobile number (e.g. 01712345678)",
+    "dateInvalid": "Enter a valid date",
+    "dateFuture": "The date can't be in the future",
+    "upazilaLong": "At most 80 characters",
+    "bioLong": "At most 300 characters",
+    "notLoggedIn": "Please log in first.",
+    "tooManyOpen": "You already have 3 open requests. Close or cancel one before posting another.",
+    "notAllowed": "You can't do that.",
+    "notEditable": "Only open requests can be edited.",
+    "neededByPast": "Choose a time in the future",
+    "neededByFar": "Choose a time within the next 30 days",
+    "bloodRequired": "Select a blood group",
+    "unitsRange": "Between 1 and 10 bags",
+    "conditionLong": "At most 120 characters",
+    "hospitalShort": "Enter the hospital name",
+    "hospitalLong": "At most 120 characters",
+    "addressLong": "At most 200 characters",
+    "noteLong": "At most 500 characters",
+    "neededByRequired": "Choose when blood is needed",
+    "requestNotFound": "This request no longer exists.",
+    "requestNotOpen": "This request is closed or expired.",
+    "cannotAcceptOwn": "You can't accept your own request.",
+    "notTargetDonor": "This request was sent to another donor.",
+    "notCompatible": "Your blood group isn't compatible with this request.",
+    "notEligibleYet": "It hasn't been long enough since your last donation.",
+    "phoneRequired": "Add your phone number to your profile first.",
+    "alreadyResponded": "You've already responded to this request.",
+    "targetInvalid": "You can't send a request to this donor.",
+    "targetIncompatible": "This donor's blood group doesn't match the patient.",
+    "starsRequired": "Give at least 1 star",
+    "commentLong": "At most 500 characters",
+    "notDonatedYet": "You can rate only after the donation is confirmed.",
+    "alreadyRated": "You already rated this donation.",
+    "reasonRequired": "Choose a reason",
+    "detailsRequired": "Add a few words about what happened",
+    "detailsLong": "At most 400 characters",
+    "cannotReportOwn": "You can't report yourself or your own request.",
+    "alreadyReported": "You already reported this.",
+    "samePassword": "The new password must be different from the old one."
+  },
+  "location": {
+    "division": "Division",
+    "selectDivision": "Select division",
+    "district": "District",
+    "selectDistrict": "Select district"
+  },
+  "onboarding": {
+    "title": "Set up your profile",
+    "stepOf": "Step {step, number} of {total, number}",
+    "optional": "optional",
+    "bloodTitle": "What is your blood group?",
+    "bloodSubtitle": "We'll show you requests that match your group.",
+    "dontKnow": "I don't know my blood group",
+    "dontKnowInfo": "No problem. You can still request blood. To donate, get tested and add your group in your profile.",
+    "locationTitle": "Where do you live?",
+    "locationSubtitle": "We need this to find nearby requests and donors.",
+    "upazila": "Upazila or area",
+    "contactTitle": "Contact and donor info",
+    "contactSubtitle": "Your number is never shown publicly.",
+    "fullName": "Full name",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish",
+    "finishing": "Saving…",
+    "welcome": "Welcome! Your profile is ready."
+  },
+  "profile": {
+    "editTitle": "Edit profile",
+    "photo": "Photo",
+    "about": "About you",
+    "fullName": "Full name",
+    "bio": "Short bio",
+    "optional": "optional",
+    "bloodGroup": "Blood group",
+    "location": "Location",
+    "upazila": "Upazila or area",
+    "donorInfo": "Contact and donor info",
+    "phone": "Phone number",
+    "phoneHint": "For example 01712345678. Only someone you agree to help can see it.",
+    "gender": "Gender",
+    "genders": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "dateOfBirth": "Date of birth",
+    "dateOfBirthHint": "Only used for the 18–60 age guideline. Nobody can see it.",
+    "lastDonated": "Last donation date",
+    "neverDonated": "I have never donated",
+    "available": "Available to donate",
+    "availableHint": "When off, you won't appear in donor search.",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Profile saved."
+  },
+  "avatar": {
+    "choose": "Choose photo",
+    "change": "Change photo",
+    "remove": "Remove photo",
+    "cropTitle": "Adjust your photo",
+    "cropHint": "Drag to move, zoom to resize.",
+    "zoom": "Zoom",
+    "cancel": "Cancel",
+    "usePhoto": "Use this photo",
+    "uploading": "Uploading…",
+    "notImage": "Please choose an image.",
+    "tooBig": "That image is larger than 10 MB.",
+    "saved": "Photo saved.",
+    "removed": "Photo removed.",
+    "failed": "Couldn't upload the photo. Please try again."
+  },
+  "donor": {
+    "available": "Available to donate",
+    "notAvailable": "Not available right now",
+    "eligibleAgain": "Can donate again from {date}",
+    "donations": "donations",
+    "ratings": "{count, plural, one {# rating} other {# ratings}}",
+    "memberSince": "Member since",
+    "about": "About",
+    "sendRequest": "Request blood",
+    "phonePrivate": "A donor's phone number is shared only after they accept.",
+    "newMember": "New"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "greeting": "Welcome, {name}",
+    "soon": "Your requests and donations will show up here soon.",
+    "editProfile": "Edit profile",
+    "viewPublic": "My public profile",
+    "welcome": "Welcome",
+    "availableTitle": "Available to donate",
+    "availableHint": "You'll be told about matching requests.",
+    "pausedTitle": "Taking a break",
+    "pausedHint": "You won't appear in donor search.",
+    "noBloodGroup": "Add your blood group to be found as a donor. Go to Edit profile.",
+    "eligibleAgain": "You can donate again from {date}",
+    "eligibleNow": "You can donate now",
+    "statDonations": "Donations",
+    "statRating": "Rating",
+    "statLives": "Lives helped",
+    "newMember": "New",
+    "requestBlood": "Request blood",
+    "findRequests": "Find requests",
+    "myRequests": "My requests",
+    "tabOpen": "Open ({count, number})",
+    "tabPast": "Past ({count, number})",
+    "noOpenRequests": "No open requests.",
+    "noPastRequests": "No past requests.",
+    "myDonations": "My donations",
+    "tabAccepted": "Accepted ({count, number})",
+    "tabCompleted": "Completed ({count, number})",
+    "tabOther": "Other ({count, number})",
+    "noDonations": "Nothing here yet.",
+    "donationStatus": {
+      "accepted": "Accepted",
+      "donated": "Donated ✓",
+      "declined": "Declined",
+      "no_show": "No-show",
+      "withdrawn": "Withdrawn"
+    }
+  },
+  "urgency": {
+    "critical": "Critical",
+    "urgent": "Urgent",
+    "normal": "Normal"
+  },
+  "requests": {
+    "title": "Blood requests",
+    "subtitle": "People who need blood right now. Help if you can.",
+    "create": "Request blood",
+    "filterGroup": "Blood group",
+    "allGroups": "All",
+    "allDistricts": "All districts",
+    "canDonate": "Requests I can donate to",
+    "emptyTitle": "No requests right now. Good news!",
+    "emptyText": "Try another group or district, or post a request yourself.",
+    "loadMore": "Load more",
+    "loading": "Loading…",
+    "loadFailed": "Couldn't load more. Please try again.",
+    "neededBy": "Needed {when}",
+    "bags": "{count, plural, one {# bag needed} other {# bags needed}}",
+    "accepted": "{count, number} accepted",
+    "noneAccepted": "nobody has accepted yet",
+    "ogTitle": "{urgency} {group} blood needed: {hospital}",
+    "ogDescription": "{district} · {count, plural, one {# bag} other {# bags}} of blood needed. Please help.",
+    "sentTo": "Sent to {name}",
+    "sentToYou": "Sent directly to you"
+  },
+  "requestForm": {
+    "createTitle": "Request blood",
+    "editTitle": "Edit request",
+    "optional": "optional",
+    "patient": "Patient",
+    "patientName": "Patient name",
+    "condition": "Why is blood needed",
+    "conditionHint": "For example: surgery, thalassemia, dengue",
+    "blood": "Blood",
+    "bloodGroup": "Blood group",
+    "bloodLocked": "The blood group can't change once posted. If it's wrong, cancel this request and post a new one.",
+    "units": "How many bags?",
+    "bags": "{count, plural, one {# bag} other {# bags}}",
+    "fewer": "Fewer bags",
+    "more": "More bags",
+    "urgency": "How urgent is it?",
+    "urgencyHint": {
+      "critical": "Needed within 24 hours, life at risk",
+      "urgent": "Needed within 1–2 days",
+      "normal": "Planned ahead, no rush"
+    },
+    "neededBy": "Needed by",
+    "neededByHint": "Within the next 30 days.",
+    "hospital": "Hospital and location",
+    "hospitalName": "Hospital name",
+    "hospitalAddress": "Address",
+    "hospitalAddressHint": "Ward, cabin or building name helps donors find you.",
+    "upazila": "Upazila or area",
+    "contact": "Contact",
+    "phone": "Your phone number",
+    "phoneHint": "Only a donor who accepts can see it.",
+    "altPhone": "Another number",
+    "note": "Anything else to add?",
+    "submit": "Post request",
+    "saveChanges": "Save changes",
+    "sending": "Posting…",
+    "created": "Your request is live.",
+    "updated": "Request updated.",
+    "directTo": "This request will be sent directly to {name}. Only they can accept it."
+  },
+  "requestDetail": {
+    "published": "Your request is live. Use the buttons below to tell people.",
+    "bloodGroup": "Blood group",
+    "hospital": "Hospital",
+    "area": "Area",
+    "patient": "Patient and note",
+    "requester": "Posted by",
+    "progress": "{done, number} of {total, number} bags received",
+    "status": {
+      "fulfilled": "Blood has been found for this request. Thank you, everyone!",
+      "cancelled": "This request was cancelled.",
+      "expired": "This request has expired.",
+      "open": ""
+    },
+    "sentTo": "This request was sent directly to {name}.",
+    "sentToYou": "This request was sent directly to you."
+  },
+  "ownerActions": {
+    "title": "Your request",
+    "edit": "Edit",
+    "markFulfilled": "I got the blood",
+    "cancel": "Cancel request",
+    "back": "No, go back",
+    "confirm": "Yes, confirm",
+    "working": "Working…",
+    "fulfilledTitle": "Did you get the blood?",
+    "fulfilledText": "The request will close and stop showing to others.",
+    "fulfilledDone": "Request closed.",
+    "cancelledTitle": "Cancel this request?",
+    "cancelledText": "Cancel if blood is no longer needed. This can't be undone.",
+    "cancelledDone": "Request cancelled."
+  },
+  "share": {
+    "title": "Spread the word",
+    "copy": "Copy link",
+    "copied": "Link copied.",
+    "copyFailed": "Couldn't copy the link."
+  },
+  "donate": {
+    "button": "I'll donate",
+    "loginToDonate": "Log in to donate",
+    "confirmTitle": "Ready to donate?",
+    "confirmText": "Your phone number will be shared with the requester so they can contact you.",
+    "messageLabel": "A message (optional)",
+    "messagePlaceholder": "For example: I can reach the hospital this afternoon",
+    "back": "Go back",
+    "confirm": "Yes, I'll donate",
+    "working": "Working…",
+    "accepted": "Thank you! You've accepted.",
+    "waiting": "You've accepted. Please get in touch now.",
+    "confirmed": "Donation confirmed. Thank you!",
+    "requester": "Requester",
+    "withdraw": "I can't make it",
+    "withdrawn": "You've withdrawn.",
+    "editProfile": "Update your profile",
+    "directOther": "This request was sent to another donor.",
+    "ended": {
+      "declined": "The requester couldn't use your offer.",
+      "no_show": "You were marked as not having come for this request."
+    },
+    "blocked": {
+      "noBloodGroup": "Add your blood group to your profile to donate.",
+      "incompatible": "Your blood group isn't compatible with this patient. You can still help by sharing the request.",
+      "notEligible": "You can donate again from {date}. Until then, please share the request.",
+      "noPhone": "Add your phone number to your profile to accept."
+    }
+  },
+  "contact": {
+    "call": "Call",
+    "alt": "Other number",
+    "privacy": "Only the requester will see your number."
+  },
+  "responses": {
+    "title": "Donors who accepted",
+    "empty": "Nobody has accepted yet. Share the request.",
+    "newDonor": "New",
+    "donations": "{count, plural, one {# donation} other {# donations}}",
+    "donor": "Donor",
+    "status": {
+      "accepted": "Accepted",
+      "donated": "Donated ✓",
+      "declined": "Declined",
+      "no_show": "Didn't come"
+    },
+    "markDonated": "Donated",
+    "noShow": "Didn't come",
+    "decline": "Decline",
+    "back": "Go back",
+    "confirm": "Yes, confirm",
+    "working": "Working…",
+    "donatedTitle": "Did {name} donate?",
+    "donatedText": "This adds to the donor's donation count and counts as 1 bag received for your request.",
+    "donatedDone": "Donation confirmed.",
+    "noShowTitle": "Did {name} not come?",
+    "noShowText": "Only choose this if the donor accepted but never came.",
+    "noShowDone": "Marked.",
+    "declinedTitle": "Decline {name}?",
+    "declinedText": "If you have enough donors you can politely decline. The donor will be told.",
+    "declinedDone": "Declined."
+  },
+  "donors": {
+    "title": "Find donors",
+    "subtitle": "Pick from donors who are ready to give blood. Their phone numbers stay hidden until they accept.",
+    "patientGroup": "Patient's blood group",
+    "selectGroup": "Select group",
+    "district": "District",
+    "selectDistrict": "Select district",
+    "includeCompatible": "Include compatible groups",
+    "search": "Search",
+    "prompt": "Choose the patient's blood group and district, then search.",
+    "emptyTitle": "No donors found right now",
+    "emptyText": "Include compatible groups, or post a request to tell everyone.",
+    "found": "{count, plural, one {# donor found} other {# donors found}}",
+    "loadMore": "Load more",
+    "exact": "Exact match",
+    "compatible": "Compatible",
+    "newDonor": "New",
+    "donations": "{count, plural, one {# donation} other {# donations}}",
+    "lastDonated": "Last donated {when}",
+    "neverDonated": "Hasn't donated yet",
+    "sendRequest": "Send request"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "bell": "Notifications",
+    "bellUnread": "Notifications, {count, number} new",
+    "view": "View",
+    "unread": "New",
+    "viewAll": "View all",
+    "markAllRead": "Mark all as read",
+    "loading": "Loading…",
+    "empty": "No notifications.",
+    "emptyTitle": "No notifications yet",
+    "emptyText": "You'll hear about it here when someone accepts your request or an urgent one matches your group.",
+    "today": "Today",
+    "earlier": "Earlier",
+    "someone": "Someone",
+    "new_request_nearby": "{group} blood needed: {hospital}, {district}",
+    "direct_request": "{actor} sent you a request: {group} blood at {hospital}",
+    "request_accepted": "{actor} accepted your request",
+    "response_withdrawn": "{actor} withdrew from your request",
+    "response_declined": "The requester couldn't use your offer this time",
+    "marked_donated": "{actor} confirmed your donation. Thank you!",
+    "request_fulfilled": "Blood was found for a request you accepted. Thank you!",
+    "request_cancelled": "{actor} cancelled a request you accepted",
+    "new_rating": "{actor} rated you {stars, number} stars"
+  },
+  "ratings": {
+    "title": "Rate your experience",
+    "rateName": "Rate {name}",
+    "starsLabel": "{count, plural, one {# star} other {# stars}}",
+    "comment": "Comment",
+    "commentPlaceholder": "How did it go? (optional)",
+    "noEdit": "Ratings can't be changed later.",
+    "submit": "Submit rating",
+    "saving": "Sending…",
+    "saved": "Thank you! Your rating was saved.",
+    "thanks": "You rated {name}. Thank you!",
+    "needsRating": "Waiting for your rating ({count, number})",
+    "reviews": "Reviews",
+    "noReviews": "No reviews yet.",
+    "someone": "A user"
+  },
+  "reports": {
+    "reportUser": "Report this member",
+    "reportRequest": "Report this request",
+    "title": "Report",
+    "description": "Tell us what's wrong and we'll look into it. Other people won't see your name.",
+    "reasonLegend": "Reason for the report",
+    "details": "Details",
+    "detailsPlaceholder": "Anything else we should know? (optional)",
+    "cancel": "Cancel",
+    "send": "Send report",
+    "sending": "Sending…",
+    "sent": "Thank you. We got your report.",
+    "reasons": {
+      "fake_request": "Fake request",
+      "asking_money": "Asking for money",
+      "harassment": "Harassment",
+      "wrong_info": "Wrong information",
+      "other": "Something else"
+    }
+  },
+  "app": {
+    "notFoundTitle": "Page not found",
+    "notFoundText": "The link may be wrong, or the page is gone.",
+    "errorTitle": "Something went wrong",
+    "errorText": "Please try again. If it keeps happening, come back in a little while.",
+    "retry": "Try again",
+    "goHome": "Back to home",
+    "loading": "Loading…",
+    "skip": "Skip to content",
+    "close": "Close"
+  },
+  "pages": {
+    "updated": "Last updated: December 2026",
+    "howItWorks": {
+      "title": "How it works",
+      "intro": "Rokto Daak is a free website. People who need blood post a call, and donors respond.",
+      "sections": [
+        {
+          "title": "1. Post a call",
+          "body": "Enter the blood group, hospital, how many bags and when. Matching donors nearby get a notification."
+        },
+        {
+          "title": "2. A donor accepts",
+          "body": "Only when a donor taps “I'll donate” do you and the donor see each other's phone number. Numbers are never shown publicly."
+        },
+        {
+          "title": "3. Donate and rate",
+          "body": "After the donation, the requester confirms it. Then you can each rate the other from 1 to 5 stars, which builds trust."
+        },
+        {
+          "title": "Want to find a donor?",
+          "body": "On the Donors page, search by blood group and district and send a call straight to one person."
+        }
+      ]
+    },
+    "eligibility": {
+      "title": "Who can donate",
+      "intro": "These are general guidelines. The blood bank or doctor makes the final decision.",
+      "sections": [
+        {
+          "title": "Age",
+          "body": "Usually between 18 and 60 years."
+        },
+        {
+          "title": "Gap between donations",
+          "body": "Wait at least 120 days (4 months) after your last donation. Once that time has passed, your profile shows “Available again”."
+        },
+        {
+          "title": "Feeling well",
+          "body": "You should feel healthy on the day you donate. If you feel unwell or are unsure, ask the doctor at the blood bank."
+        },
+        {
+          "title": "Keep in mind",
+          "body": "Nobody should pay or be paid for blood. If someone asks for money, report them."
+        }
+      ]
+    },
+    "about": {
+      "title": "About us",
+      "intro": "Rokto Daak is a free, volunteer project for the people of Bangladesh.",
+      "sections": [
+        {
+          "title": "Why",
+          "body": "In an emergency, people lose precious time posting on Facebook and calling around. We want a call to reach the right people fast."
+        },
+        {
+          "title": "Free, always",
+          "body": "There are no fees, no ads and no buying or selling of blood. Donating is voluntary and free."
+        },
+        {
+          "title": "How you can help",
+          "body": "Report anything that looks wrong, and tell the people you know about the website."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy",
+      "intro": "In plain words: what we keep and who can see it.",
+      "sections": [
+        {
+          "title": "What we keep",
+          "body": "Your name, email, blood group, district/area, phone number, an optional photo and short bio, plus your requests, responses and ratings."
+        },
+        {
+          "title": "What everyone sees",
+          "body": "Name, photo, blood group, area, number of donations, rating and reviews. Your email and phone number are not shown publicly."
+        },
+        {
+          "title": "Who sees your phone",
+          "body": "Only the requester of a call and the donors who accepted that call can see each other's numbers."
+        },
+        {
+          "title": "Your control",
+          "body": "You can edit your details in your profile and delete your account in Settings. We don't sell your data to advertisers or anyone else."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms",
+      "intro": "By using Rokto Daak you agree to these terms.",
+      "sections": [
+        {
+          "title": "Be truthful",
+          "body": "Give correct information in calls and profiles. Fake requests are not allowed."
+        },
+        {
+          "title": "No money",
+          "body": "Asking for or offering money or gifts in exchange for blood is not allowed. Report it if you see it."
+        },
+        {
+          "title": "Be respectful",
+          "body": "Don't harass or pester others. Accounts that break the rules may be closed."
+        },
+        {
+          "title": "Not medical advice",
+          "body": "This site is not medical advice. The blood bank or a doctor decides who may give or receive blood."
+        },
+        {
+          "title": "Responsibility",
+          "body": "We connect people. We can't promise that someone will answer a call or that blood will be found."
+        }
+      ]
+    }
+  }
+}
