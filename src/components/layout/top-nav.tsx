@@ -18,6 +18,10 @@ export async function TopNav() {
   const unread = userId ? await getUnreadCount() : 0;
   const email = typeof claims?.email === "string" ? claims.email : "";
   const fullName = typeof claims?.user_metadata?.full_name === "string" ? claims.user_metadata.full_name : "";
+  // Only the photo is needed here (not the whole profile).
+  const { data: me } = userId
+    ? await supabase.from("profiles").select("avatar_path, updated_at").eq("id", userId).maybeSingle()
+    : { data: null };
 
   const links = [
     { href: "/requests", label: t("nav.requests") },
@@ -58,7 +62,7 @@ export async function TopNav() {
           <ThemeSwitch />
           {userId ? <NotificationBell userId={userId} unread={unread} /> : null}
           {claims ? (
-            <UserMenu name={fullName} email={email} />
+            <UserMenu name={fullName} email={email} avatarPath={me?.avatar_path} avatarVersion={me?.updated_at} />
           ) : (
             <Link
               href="/login"

@@ -13,25 +13,27 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { UserAvatar } from "@/components/shared/user-avatar";
 import { signOut } from "@/features/auth/actions";
 
 interface UserMenuProps {
   name: string;
   email: string;
+  avatarPath?: string | null;
+  avatarVersion?: string;
 }
 
-export function UserMenu({ name, email }: UserMenuProps) {
+export function UserMenu({ name, email, avatarPath, avatarVersion }: UserMenuProps) {
   const t = useTranslations("menu");
   const [pending, startTransition] = useTransition();
-  const initial = (name || email).trim().charAt(0).toUpperCase();
 
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
         aria-label={t("account")}
-        className="flex size-11 items-center justify-center rounded-full bg-primary-soft text-base font-bold text-badge-foreground"
+        className="flex size-11 items-center justify-center rounded-full"
       >
-        {initial}
+        <UserAvatar name={name || email} path={avatarPath} version={avatarVersion} size={40} />
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="min-w-56">
         <DropdownMenuGroup>
